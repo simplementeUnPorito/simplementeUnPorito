@@ -64,7 +64,7 @@ Also: [PCB redesign of an IoT groundwater monitor](https://github.com/simplement
 
 ### Publications
 - **E. D. Álvarez, V. A. González, E. A. Vargas Cabral.** *Digitally Assisted Analog Front-End for Geophone Instrumentation.* IEEE URUCON 2026, Montevideo, Uruguay (accepted).
-- **E. D. Álvarez, E. A. Vargas Cabral, V. A. González.** *Development and experimental evaluation of a distributed electronic platform for seismic acquisition oriented to MASW analysis.* XI Encuentro de Investigadores del Paraguay, 2026 (oral presentation).
+- **E. D. Álvarez, E. A. Vargas Cabral, V. A. González.** *Development and experimental evaluation of a distributed electronic platform for seismic acquisition oriented to MASW analysis.* XI Encuentro de Investigadores del Paraguay, 2026 (oral presentation). [Presentation certificate](https://1drv.ms/i/c/b5d3e0984b65ad85/IQD4Ey-s_z8vTKj7mAs_e6S8AbFMJvu5K1bqsFGFnb8oOq8?e=IWhZY4).
 
 ### Toolbox
 **Embedded:** PSoC 5LP · ESP32/ESP32-S3 (ESP-IDF, PlatformIO) · Arduino · ESP-NOW · I²C/SPI/UART · DMA  
@@ -77,7 +77,7 @@ Also: [PCB redesign of an IoT groundwater monitor](https://github.com/simplement
 - **Electronics Engineering** (thesis stage), Universidad Católica "Nuestra Señora de la Asunción", merit scholarship for academic excellence
 - **Licentiate in Electronics**, Universidad Católica "Nuestra Señora de la Asunción" (2026)
 - **Diploma in University Teaching**, Universidad Americana, 160 h (2026)
-- **Industrial Technical Baccalaureate, Electronics emphasis**, Colegio Técnico y Centro de Entrenamiento Vocacional "Carlos Antonio López" (2017–2019): final project, an [Arduino robotic arm with an IMU sensor glove](https://github.com/simplementeUnPorito/arduino-robotic-arm-2019)
+- **Industrial Technical Baccalaureate, Electronics emphasis**, Colegio Técnico y Centro de Entrenamiento Vocacional "Carlos Antonio López" (2017–2019): final project, an [Arduino robotic arm with an IMU sensor glove](https://github.com/simplementeUnPorito/arduino-robotic-arm-2019). [Diploma excerpt](docs/img/diploma-tecnico.png).
 - **ECI 2024, Universidad de Buenos Aires:** Deep Learning for Computer Vision · NeuroAI · LLMs
 - **Hands-on Workshop on Network Security**, University of South Carolina (2026)
 
@@ -136,7 +136,7 @@ También: [rediseño de PCB de un monitor IoT de aguas subterráneas](https://gi
 
 ### Publicaciones
 - **E. D. Álvarez, V. A. González, E. A. Vargas Cabral.** *Digitally Assisted Analog Front-End for Geophone Instrumentation.* IEEE URUCON 2026, Montevideo, Uruguay (aceptado).
-- **E. D. Álvarez, E. A. Vargas Cabral, V. A. González.** *Development and experimental evaluation of a distributed electronic platform for seismic acquisition oriented to MASW analysis.* XI Encuentro de Investigadores del Paraguay, 2026 (presentación oral).
+- **E. D. Álvarez, E. A. Vargas Cabral, V. A. González.** *Development and experimental evaluation of a distributed electronic platform for seismic acquisition oriented to MASW analysis.* XI Encuentro de Investigadores del Paraguay, 2026 (presentación oral). [Certificado de la ponencia](https://1drv.ms/i/c/b5d3e0984b65ad85/IQD4Ey-s_z8vTKj7mAs_e6S8AbFMJvu5K1bqsFGFnb8oOq8?e=IWhZY4).
 
 ### Herramientas
 **Sistemas embebidos:** PSoC 5LP · ESP32/ESP32-S3 (ESP-IDF, PlatformIO) · Arduino · ESP-NOW · I²C/SPI/UART · DMA<br>
@@ -149,7 +149,7 @@ También: [rediseño de PCB de un monitor IoT de aguas subterráneas](https://gi
 - **Ingeniería Electrónica** (etapa de tesis), Universidad Católica "Nuestra Señora de la Asunción", beca por excelencia académica
 - **Licenciatura en Electrónica**, Universidad Católica "Nuestra Señora de la Asunción" (2026)
 - **Diplomado en Didáctica Universitaria**, Universidad Americana, 160 h (2026)
-- **Bachillerato Técnico Industrial, énfasis en Electrónica**, Colegio Técnico y Centro de Entrenamiento Vocacional "Carlos Antonio López" (2017-2019): proyecto final, un [brazo robótico Arduino con guante de sensores IMU](https://github.com/simplementeUnPorito/arduino-robotic-arm-2019)
+- **Bachillerato Técnico Industrial, énfasis en Electrónica**, Colegio Técnico y Centro de Entrenamiento Vocacional "Carlos Antonio López" (2017-2019): proyecto final, un [brazo robótico Arduino con guante de sensores IMU](https://github.com/simplementeUnPorito/arduino-robotic-arm-2019). [Extracto del diploma](docs/img/diploma-tecnico.png).
 - **ECI 2024, Universidad de Buenos Aires:** Deep Learning for Computer Vision · NeuroAI · LLMs
 - **Hands-on Workshop on Network Security**, University of South Carolina (2026)
 
